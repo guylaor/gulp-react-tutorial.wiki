@@ -8,6 +8,17 @@ That's it!
 
 Now let's run the commands to install gulp and set it up. You will need to have **npm** installed before we can do anything. If you don't have npm - get it here: http://nodejs.org 
 
-So, now run
+So, now run in you command line tool:
 
 `npm init`
+
+Follow the instructions - this part is pretty self explanatory. You are required to give a name and description to your project. 
+
+Once you are done with this step, you will notice a new file in your project folder. This is package.json - This is the file npm uses to handle all the dependencies of your project. 
+
+now run:
+
+`npm install --save-dev gulp`
+
+This will install gulp and add it as a development dependency, which means it will not ship out with your final app, but only be used for development. 
+

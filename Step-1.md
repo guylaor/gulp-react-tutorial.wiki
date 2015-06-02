@@ -24,11 +24,11 @@ This will install gulp and add it as a development dependency, which means it wi
 
 Now create a file in your root directory called gulpfile.js with this content:
 
-`// tiny gulp file`
+      // tiny gulp file
 
-`var gulp = require('gulp'); `
+      var gulp = require('gulp'); 
 
-`gulp.task('default', function() {`
-    `return gulp.src('src/*.js')`
-        `.pipe(gulp.dest('build'));`
-`});`
+      gulp.task('default', function() {
+          return gulp.src('src/*.js')
+              .pipe(gulp.dest('build'));
+      });

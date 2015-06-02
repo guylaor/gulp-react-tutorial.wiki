@@ -32,3 +32,9 @@ Now create a file in your root directory called gulpfile.js with this content:
           return gulp.src('src/*.js')
               .pipe(gulp.dest('build'));
       });
+
+
+now run the following command and see what happens:
+
+`gulp`
+

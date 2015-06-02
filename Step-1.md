@@ -38,3 +38,4 @@ now run the following command and see what happens:
 
 `gulp`
 
+You will discover that gulp created a new folder called "build", and copied the source files into it. This is very basic, but we will build more functionality on top of this. 

@@ -11,7 +11,11 @@ and:
 `npm install --save react`
 
 
-and change your gulp file to:
+Let's go through these and understand what they do. First we install browserify as a dev dependency. What browserify does (http://browserify.org/) is to compile all the ec6 javascript code into ec5 javascript so that browsers can actually run this stuff. vinyl-source-stream is required by browserify to get a stream of all the files together (something like that). And finally reacitfy transforms all the react jsx syntax into plain javascript. It does the same as the react-tools module that appears on the react website, and allows that to work with browserify.  
+ 
+After that we also include the actual react library, notice that this is not a dev dependency because we will need this in the actual final build. 
+
+Next, change your gulp file to:
 
       // not so tiny gulp file
 

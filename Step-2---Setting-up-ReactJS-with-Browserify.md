@@ -82,3 +82,5 @@ also, I made a test file in the root folder called test.html
           </body>
 
 After you created these files, run gulp and open test.html. You should be getting your simple hello world app done in react!
+
+You can see the code in: https://github.com/guylaor/gulp-react-tutorial/tree/master/Step-2
